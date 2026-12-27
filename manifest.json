@@ -1,9 +1,8 @@
 {
-  "name": "ArnabX Docs",
+  "name": "Docs",
   "short_name": "Docs",
-  "description": "Official Searchable Developer Documentation & Architecture Portal",
-  "start_url": "./",
+  "start_url": ".",
   "display": "standalone",
-  "background_color": "#050811",
+  "background_color": "#0f172a",
   "theme_color": "#38bdf8"
 }
